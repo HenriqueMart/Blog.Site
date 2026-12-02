@@ -2,7 +2,10 @@
 title: Transformando seu negócio em uma loja virtual
 date: 2024-12-28 10:20:00
 description: Se você está buscando uma maneira simples e eficaz de vender seus produtos online, o Site.Set é a solução perfeita para você.
-image: assets/primeiro-post.png
+image: /assets/primeiro-post.png
+author:
+    name: ASpen Dokidis
+    avatar: /customer-01.png
 
 
 
